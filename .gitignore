@@ -1,0 +1,7 @@
+data/GEO/
+results/Expression_Matrix.csv
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+venv/
